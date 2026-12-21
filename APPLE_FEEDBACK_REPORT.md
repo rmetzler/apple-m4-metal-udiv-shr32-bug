@@ -1,5 +1,7 @@
 # Apple Feedback Assistant Report — Metal Shader Compiler Miscompilation on Apple M4
 
+- **Feedback ID:** `FB26066315` (filed 2026-12-21, status: Open)
+
 ## Title
 **Metal Shader Compiler miscompiles unsigned 32-bit constant division/modulo on `uint(x >> 32u)`: `umulh` reads lower 32-bit half `lo` instead of upper 32-bit half `hi` (Apple M4, macOS 26.5.2)**
 
