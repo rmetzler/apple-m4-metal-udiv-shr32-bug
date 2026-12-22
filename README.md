@@ -79,9 +79,9 @@ Contributions from other Apple Silicon generations (M1/M2/M3/M5) and macOS versi
 
 ## Second Metal Shader Compiler Bug in This Repository
 
-We found a second, independent silent miscompilation bug on the same **Apple M4 (`macOS 26.5.2 / 25F84`)** setup:
+We found a second, independent silent miscompilation bug on the same **Apple M4 (`macOS 26.5.2 / 25F84`)** setup (**Apple Feedback Assistant ID:** `FB26081331`, filed 2026-12-22):
 
-- **[`thread-array-postloop-zero/`](thread-array-postloop-zero/README.md):** Constant-indexed loads (`w[0]`, `w[1]`, `w[N-1]`) from a thread-private 32-/64-bit array (`int`, `uint`, `float`, `int64_t`) with **`N >= 33`** silently return **`0`** after a dynamic-bound read-only loop (under both `Default` & `Size` optimization levels and `MTLMathMode.safe`).
+- **[`thread-array-postloop-zero/`](thread-array-postloop-zero/README.md):** Constant-indexed loads (`w[0]`, `w[1]`, `w[N-1]`) from a thread-private 32-/64-bit array (`int`, `uint`, `float`, `int64_t`) with **`N >= 33`** silently return **`0`** after a dynamic-bound read-only loop (under both `Default` & `Size` optimization levels and `MTLMathMode.safe`; passes 24/24 on Apple M3 Max / `macOS 15.7.4`).
 - Quick run for both bugs:
   ```bash
   swift metal_m4_udiv_shr32_repro.swift

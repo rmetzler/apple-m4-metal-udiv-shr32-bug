@@ -2,7 +2,8 @@
 
 Minimal standalone reproducer for a second Metal Shader Compiler silent miscompilation bug observed on **Apple M4** (`macOS 26.5.2`, Build `25F84`), reproducing under **both** `MTLLibraryOptimizationLevel.default` and `.size`, and with **`MTLMathMode.safe`**.
 
-> See [`APPLE_FEEDBACK_REPORT.md`](APPLE_FEEDBACK_REPORT.md) for the full copy-pasteable Apple Feedback Assistant report.
+> **Apple Feedback Assistant ID:** `FB26081331` (filed 2026-12-22, status: Open)  
+> See [`APPLE_FEEDBACK_REPORT.md`](APPLE_FEEDBACK_REPORT.md) for the full report text.
 
 ## Minimal 8-Line Reproducer
 

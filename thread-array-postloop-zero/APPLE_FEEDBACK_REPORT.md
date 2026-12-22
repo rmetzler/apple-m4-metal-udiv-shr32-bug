@@ -1,10 +1,10 @@
 # Apple Feedback Assistant Report — Metal Shader Compiler Miscompilation on Thread-Private Arrays (`N >= 33`)
 
-- **Feedback ID:** *(pending — to be filled after submission)*
+- **Feedback ID:** `FB26081331` (filed 2026-12-22, status: Open — Developer Technologies & SDKs / Metal, macOS)
 - **Related Report:** `FB26066315` (separate Metal Shader Compiler bug on `uint(x >> 32u) / C`)
 
 ## Title
-**Metal Shader Compiler silently returns `0` for constant-indexed loads from thread-private 32-/64-bit arrays (`N >= 33`) after a dynamic-bound read-only loop (Apple M4, macOS 26.5.2)**
+**Metal Shader Compiler silently returns `0` for constant-indexed loads from thread-private 32-/64-bit arrays (`N >= 33`) after a dynamic-bound read-only loop (Apple M4, macOS 26.5.2; passes on M3 Max / macOS 15.7.4)**
 
 ## Area / Product
 Developer Tools / Metal / Metal Shader Compiler (macOS)
