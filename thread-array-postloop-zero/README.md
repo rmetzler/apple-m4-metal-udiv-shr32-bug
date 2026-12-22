@@ -41,3 +41,4 @@ Contributions from other Apple Silicon generations (M1/M2/M3/M4/M5) and macOS ve
 | Device | macOS / Build | Result |
 |---|---|---|
 | Apple M4 | macOS 26.5.2 (`25F84`) | **Reproduces (12/12 FAIL across Default & Size + `MTLMathMode.safe`, 12/12 control PASS)** |
+| Apple M3 Max (30-core GPU) | macOS 15.7.4 (`24G517`) | Does not reproduce (24/24 PASS across Default & Size + `MTLMathMode.safe`) |
