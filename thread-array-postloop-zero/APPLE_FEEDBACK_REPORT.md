@@ -10,8 +10,8 @@
 Developer Tools / Metal / Metal Shader Compiler (macOS)
 
 ## Environment
-- **Hardware:** Apple M4 (arm64)
-- **OS:** macOS 26.5.2 (Build `25F84`)
+- **Affected Hardware / OS:** Apple M4 (MacBook Air, arm64) — macOS 26.5.2 (Build `25F84`) — **Reproduces (12/12 FAIL, 12/12 controls PASS)**
+- **Unaffected Comparison Device:** Apple M3 Max (30-core GPU, arm64) — macOS 15.7.4 (Build `24G517`) — **Does NOT reproduce (24/24 PASS)** → regression in macOS 26.x Metal compiler or M4-specific backend/pass issue
 - **Compiler / Runtime:** Runtime `MTLDevice.makeLibrary(source:options:)` (Apple Swift 6.3.3 / macOS 26.5.2 CLT)
 - **Optimization & Math Modes:** Reproduces under **both** `MTLLibraryOptimizationLevel.default` and `MTLLibraryOptimizationLevel.size`, and with **`MTLMathMode.safe`** enabled
 
