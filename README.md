@@ -73,6 +73,7 @@ Contributions from other Apple Silicon generations (M1/M2/M3/M5) and macOS versi
 | Device | macOS / Build | Result |
 |---|---|---|
 | Apple M4 | macOS 26.5.2 (`25F84`) | **Reproduces (4/4 FAIL, 6/6 control PASS)** |
+| Apple M3 Max (30-core GPU) | macOS 15.7.4 (`24G517`) | **Reproduces (4/4 FAIL, 6/6 control PASS)** |
 
 ---
 
